@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Number Guessing Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <section class="game-card" aria-labelledby="game-title">
+      <p class="eyebrow">Simple JavaScript Game</p>
+      <h1 id="game-title">Number Guessing Game</h1>
+      <p class="subtitle">
+        Guess a number between <strong>1</strong> and <strong>100</strong>. Try to find the hidden number in the fewest attempts.
+      </p>
+
+      <div class="game-panel">
+        <label for="guessInput">Enter your guess</label>
+        <div class="input-row">
+          <input
+            type="text"
+            id="guessInput"
+            placeholder="Type a number from 1 to 100"
+            autocomplete="off"
+            aria-describedby="message attempts"
+          />
+          <button id="checkBtn" type="button">Check Guess</button>
+        </div>
+
+        <p id="message" class="message" role="status" aria-live="polite">
+          Make a guess to start the game.
+        </p>
+
+        <div class="stats" id="attempts" aria-label="Number of attempts made">
+          Attempts: <span id="attemptCount">0</span>
+        </div>
+
+        <button id="newGameBtn" class="secondary-btn" type="button">New Game</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
